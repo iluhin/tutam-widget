@@ -1,6 +1,8 @@
 # Tutam widget: a free city chat for any website
 
-![Tutam](cover.png)
+![Tutam: city chats of Russia](cover.jpg)
+
+> Далеко только на карте. Выбери город и начни разговор.
 
 [Tutam](https://gdesvoi.ru) is a free online chat of your city: people in 170+ Russian cities talk with those who live nearby, without registration.
 The widget puts that city chat on any website with one line of code.
